@@ -9,7 +9,8 @@ chmod -R 755 /var/log/roboshop
 touch /var/log/roboshop/ansible.log
 
 cd /home/ec2-user
-git clone https://github.com/daws-90s/ansible-roboshop-v3.git
-cd ansible-roboshop-v3
+git clone https://github.com/sravan-95/roboshop-dev-infra.git
+cd roboshop-dev-infra
 git pull
 ansible-playbook -e component=$component -e env=$environment roboshop.yaml
+
