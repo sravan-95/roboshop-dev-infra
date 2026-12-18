@@ -7,7 +7,7 @@ variable "environment" {
 }
 
 variable "zone_id" {
-    default = "Z07086101C1CVP7AT2UK4"
+    default = "Z026470035I085AUUNRXW"
 }  
 
 variable "domain_name" {
