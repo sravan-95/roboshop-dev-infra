@@ -6,7 +6,7 @@ resource "aws_instance" "catalogue" {
   
   tags = merge(
     {
-        Name = "${local.common_name}-catalogue"
+        Name = "${local.common_name}-catalogue" 
     },
     local.common_tags
   )
