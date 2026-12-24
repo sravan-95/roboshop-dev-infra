@@ -8,7 +8,7 @@ terraform {
 
   # remote state storage location
   backend "s3" {
-    bucket         = "robohop-sravan"
+    bucket         = "roboshop-sravan"
     key            = "roboshop-acm.tfstate"
     region         = "us-east-1"
     encrypt        = true
